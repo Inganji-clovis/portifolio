@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Help / Contact — Inganji</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="help.html">
+  <header class="site-header">
+    <div class="header-inner">
+      <img class="avatar" src="images/PXL_20240302_172139943.PORTRAIT.jpg" alt="Inganji avatar">
+      <div class="title">
+        <h1>Contact & Help</h1>
+        <p class="subtitle">Get in touch</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="leftbar">
+      <div class="avatars">
+        <img src="images/PXL_20240423_103223026.PORTRAIT~2.jpg" alt="avatar-1">
+        <img src="images/PXL_20240423_103230338.PORTRAIT~2.jpg" alt="avatar-2">
+      </div>
+      <p class="encourage">Reach out — collaboration starts with a message.</p>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="quotes.html">Quotes</a>
+        <a href="myself.html">Myself</a>
+        <a href="help.html">Help</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section style="background:rgba(255,255,255,0.02);padding:14px;border-radius:8px;color:var(--muted)">
+        <h2>Contact</h2>
+        <p>Phone: <strong>+250 799 399 035</strong></p>
+        <p>Instagram: <strong>@1nganji</strong></p>
+        <p>TikTok: <strong>1nganji</strong></p>
+
+        <h3>Message me</h3>
+        <form id="contactForm">
+          <label>Name<br><input type="text" name="name" required style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)"></label>
+          <label style="display:block;margin-top:8px">Email<br><input type="email" name="email" required style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)"></label>
+          <label style="display:block;margin-top:8px">Message<br><textarea name="message" required style="width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text);min-height:120px"></textarea></label>
+          <button type="submit" style="margin-top:10px;padding:10px 14px;border-radius:6px;background:var(--accent);border:none;color:#001;cursor:pointer">Send message</button>
+        </form>
+      </section>
+
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="close" class="lightbox-close" aria-label="Close">×</button>
+        <img id="lightbox-img" alt="" />
+        <div id="caption" class="caption"></div>
+      </div>
+
+    </main>
+
+    <aside class="rightbar">
+      <img class="portrait-vertical" src="images/PXL_20240302_171410140.PORTRAIT~2.jpg" alt="Inganji portrait">
+      <p class="bio">I can help with web development, mentoring and project reviews.</p>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <small>Contact page — messages will open your email client (demo).</small>
+  </footer>
+  <script src="js/gallery.js"></script>
+  <script>
+    // basic contact form: open mailto with filled content
+    document.getElementById('contactForm')?.addEventListener('submit', function(e){
+      e.preventDefault();
+      const f = e.target;
+      const subject = encodeURIComponent('Message from ' + f.name.value);
+      const body = encodeURIComponent('Name: '+f.name.value+'\nEmail: '+f.email.value+'\n\n'+f.message.value);
+      window.location.href = 'mailto:your-email@example.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>

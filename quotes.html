@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quotes — Inganji</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="quotes">
+  <header class="site-header">
+    <div class="header-inner">
+      <img class="avatar" src="images/PXL_20240302_172139943.PORTRAIT.jpg" alt="Inganji avatar">
+      <div class="title">
+        <h1>Inganji Fiscal Clovis</h1>
+        <p class="subtitle">Quotes & inspiration</p>
+      </div>
+
+      <nav class="top-nav" aria-label="Top navigation">
+        <a href="index.html">Home</a>
+        <a href="quotes.html">Quotes</a>
+        <a href="myself.html">Myself</a>
+        <a href="help.html">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="leftbar">
+      <p class="encourage">Keep building — every small project makes you stronger.</p>
+    </aside>
+
+    <main>
+      <h2 class="page-title">Quotes</h2>
+
+      <!-- gallery — populated by js/gallery.js -->
+      <section id="gallery" class="gallery" aria-label="Quotes gallery"></section>
+
+      <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button id="close" class="lightbox-close" aria-label="Close">×</button>
+        <img id="lightbox-img" alt="" />
+        <div id="caption" class="caption"></div>
+      </div>
+    </main>
+
+    <aside class="rightbar">
+      <p class="bio">Developer, mentor, and lifelong learner.</p>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <small>Quotes and images from this portfolio.</small>
+  </footer>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
